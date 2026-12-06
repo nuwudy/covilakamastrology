@@ -49,4 +49,22 @@ class HomeController extends Controller
             'readingProducts'
         ));
     }
+
+    /**
+     * Display the dedicated full profile & stacked credentials page of Dr. E. K. Raja Varma.
+     */
+    public function profile()
+    {
+        $settings = Setting::all()->pluck('value', 'key')->toArray();
+        $qualifications = Qualification::orderBy('sort_order', 'asc')->get();
+        $books = Book::where('is_active', true)->orderBy('sort_order', 'asc')->get();
+        $videos = Video::where('is_active', true)->orderBy('sort_order', 'asc')->take(3)->get();
+
+        return view('profile', compact(
+            'settings',
+            'qualifications',
+            'books',
+            'videos'
+        ));
+    }
 }

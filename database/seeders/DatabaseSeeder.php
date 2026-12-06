@@ -77,10 +77,26 @@ class DatabaseSeeder extends Seeder
             [
                 'title' => 'Ph.D. (Doctorate of Philosophy) in Vedic Astrology',
                 'institution' => 'Indian Astrology and Maharshi Academics (IAMA) Open University, Florida',
-                'year' => '2026',
-                'highlights' => 'Doctoral dissertation and specialised research in Online Astro Counselling and psychological Vedic synthesis.',
+                'year' => 'Conferred Sep 03, 2026 • Cert ID: IAMA00344',
+                'highlights' => 'Officially conferred Doctor of Philosophy in Astrology (Issued Oct 01, 2026, Cert ID: IAMA00344) with specialized doctoral research in Online Astro Counselling and psychological Vedic synthesis.',
                 'badge_text' => 'Ph.D. Doctorate',
                 'sort_order' => 1,
+            ],
+            [
+                'title' => 'Mahakal Jyotish Ratna Award 2026',
+                'institution' => 'International Vedic Astrology Federation (IVAF LLC — USA, India, Australia)',
+                'year' => '27th November 2026 • Indore, Madhya Pradesh',
+                'highlights' => 'Presented in recognition of valued participation and scholarly contribution at the International Astrology Maha Summit held on 27th November 2026 in Indore.',
+                'badge_text' => 'IVAF Award 2026',
+                'sort_order' => 2,
+            ],
+            [
+                'title' => 'Vedic Astrology Excellence Award 2026 (Certificate of Excellence)',
+                'institution' => 'International Vedic Astrology Federation (IVAF — International Astrology Forum)',
+                'year' => '27th November 2026 • Indore, Madhya Pradesh',
+                'highlights' => 'Official Certificate of Excellence honoring distinction in traditional Vedic astrology, ethical astro-counselling, and participation in the International Astrology Maha Summit.',
+                'badge_text' => 'Excellence Award 2026',
+                'sort_order' => 3,
             ],
             [
                 'title' => 'Vidya Vachaspathi in Vedic Astrology (Gold Medalist)',
@@ -88,7 +104,7 @@ class DatabaseSeeder extends Seeder
                 'year' => 'Convocation: 27th September 2026',
                 'highlights' => 'Honoured with the Gold Medal for outstanding merit and mastery in Classical Parashara and Jaimini Vedic Astrology.',
                 'badge_text' => 'Gold Medalist 2026',
-                'sort_order' => 2,
+                'sort_order' => 4,
             ],
             [
                 'title' => 'P. G. Diploma in Vedic Astrology',

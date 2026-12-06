@@ -764,6 +764,13 @@
                                     <p class="text-xs text-amber-100/85 leading-relaxed">
                                         Under the supreme divine blessings of Goddess Kollur Sri Mookambika Devi, Dr. E. K. Raja Varma (Ph.D. in Vedic Astrology & Online Astro Counselling, Florida) guides seekers through authentic horoscope readings, marriage compatibility, and compassionate spiritual guidance.
                                     </p>
+                                    <div class="pt-2 flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                                        <a href="{{ route('profile') }}"
+                                           class="inline-flex items-center space-x-1.5 px-4 py-2 rounded-xl text-xs font-bold text-[#1a1128] bg-gradient-to-r from-amber-300 via-yellow-400 to-amber-500 hover:from-amber-200 hover:to-yellow-300 shadow-lg hover:shadow-amber-500/30 transition-all transform hover:-translate-y-0.5">
+                                            <span>🏅 View Full Profile &amp; Credentials</span>
+                                            <span>→</span>
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
                         </div>

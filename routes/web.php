@@ -25,6 +25,8 @@ use Illuminate\Support\Facades\Route;
 
 // Public Front-End Routes
 Route::get('/', [HomeController::class, 'index'])->name('home');
+Route::get('/dr-ek-raja-varma', [HomeController::class, 'profile'])->name('profile');
+Route::redirect('/profile', '/dr-ek-raja-varma', 301);
 
 // Exclusive Vedic Astrology Video Gallery (Cinema / Movie Showcase)
 Route::get('/videos', [VideoController::class, 'index'])->name('videos.index');
@@ -83,6 +85,7 @@ Route::get('/sitemap.xml', function () {
     $xml = '<?xml version="1.0" encoding="UTF-8"?>';
     $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
     $xml .= '<url><loc>' . url('/') . '</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>';
+    $xml .= '<url><loc>' . route('profile') . '</loc><changefreq>monthly</changefreq><priority>0.95</priority></url>';
     $xml .= '<url><loc>' . route('videos.index') . '</loc><changefreq>daily</changefreq><priority>0.9</priority></url>';
     $xml .= '<url><loc>' . route('shop.index') . '</loc><changefreq>daily</changefreq><priority>0.9</priority></url>';
     $xml .= '<url><loc>' . url('/blog') . '</loc><changefreq>daily</changefreq><priority>0.8</priority></url>';
